@@ -1,0 +1,31 @@
+:root{
+    --primaryColor : #3D52A0;
+    --baseColor: #7291E6;
+    --secondaryColor: #8698C4;
+    --secondarybase:#AEBBDB;
+    --colors:#EEE8F5;
+    --WebPageClr:#D8DDFF;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.bodyClr{
+    background-color: var(--WebPageClr);
+}
+.btn{
+    background-color: var(--primaryColor);
+    color: var(--colors);
+}
+
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+
+}
